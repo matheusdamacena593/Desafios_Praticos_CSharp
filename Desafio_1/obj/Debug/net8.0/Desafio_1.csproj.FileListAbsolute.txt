@@ -1,0 +1,14 @@
+C:\projects\Desafios_Praticos\Desafio_1\bin\Debug\net8.0\Desafio_1.exe
+C:\projects\Desafios_Praticos\Desafio_1\bin\Debug\net8.0\Desafio_1.deps.json
+C:\projects\Desafios_Praticos\Desafio_1\bin\Debug\net8.0\Desafio_1.runtimeconfig.json
+C:\projects\Desafios_Praticos\Desafio_1\bin\Debug\net8.0\Desafio_1.dll
+C:\projects\Desafios_Praticos\Desafio_1\bin\Debug\net8.0\Desafio_1.pdb
+C:\projects\Desafios_Praticos\Desafio_1\obj\Debug\net8.0\Desafio_1.GeneratedMSBuildEditorConfig.editorconfig
+C:\projects\Desafios_Praticos\Desafio_1\obj\Debug\net8.0\Desafio_1.AssemblyInfoInputs.cache
+C:\projects\Desafios_Praticos\Desafio_1\obj\Debug\net8.0\Desafio_1.AssemblyInfo.cs
+C:\projects\Desafios_Praticos\Desafio_1\obj\Debug\net8.0\Desafio_1.csproj.CoreCompileInputs.cache
+C:\projects\Desafios_Praticos\Desafio_1\obj\Debug\net8.0\Desafio_1.dll
+C:\projects\Desafios_Praticos\Desafio_1\obj\Debug\net8.0\refint\Desafio_1.dll
+C:\projects\Desafios_Praticos\Desafio_1\obj\Debug\net8.0\Desafio_1.pdb
+C:\projects\Desafios_Praticos\Desafio_1\obj\Debug\net8.0\Desafio_1.genruntimeconfig.cache
+C:\projects\Desafios_Praticos\Desafio_1\obj\Debug\net8.0\ref\Desafio_1.dll
